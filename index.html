@@ -5,8 +5,8 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Mosiah James | AI-Native Developer Portfolio</title>
 <meta name="description" content="Mosiah James — AI-native software developer with a hands-on construction background.">
-<link rel="preconnect" href="[https://fonts.googleapis.com">](<https://fonts.googleapis.com">)
-<link href="[https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap"](https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap") rel="stylesheet">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet">
 <style>
   :root{
     --navy:#0A1628; --navy-2:#0E1D33; --line:#1C3352;
@@ -96,6 +96,20 @@
   .card .tags{margin-top:12px;display:flex;gap:6px;flex-wrap:wrap;}
   .card .tags span{font-family:'JetBrains Mono';font-size:9px;color:var(--blue);border:1px solid var(--line);padding:3px 7px;}
 
+  /* HANDS-ON BUILDS (trades gallery) */
+  .trades{margin-top:56px;padding-top:40px;border-top:1px dashed var(--line);}
+  .trades h3{font-family:'Space Grotesk';font-size:22px;font-weight:600;}
+  .trades .lede{margin-top:10px;color:var(--dim);max-width:640px;font-size:15px;}
+  .media-grid{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:28px;}
+  @media(max-width:900px){.media-grid{grid-template-columns:repeat(2,1fr);}}
+  @media(max-width:560px){.media-grid{grid-template-columns:1fr;}}
+  .media-card{border:1px solid var(--line);background:var(--navy-2);display:flex;flex-direction:column;}
+  .media-card img,.media-card video{width:100%;aspect-ratio:9/16;object-fit:cover;display:block;background:#000;border-bottom:1px solid var(--line);}
+  .media-card .cap{padding:12px 14px;}
+  .media-card .cap h6{font-family:'Space Grotesk';font-size:13px;}
+  .media-card .cap p{font-size:12px;color:var(--dim);margin-top:4px;}
+  .media-card .type{font-family:'JetBrains Mono';font-size:9px;color:var(--blue);letter-spacing:0.08em;text-transform:uppercase;}
+
   /* CERTS */
   .certs{padding:50px 0;border-bottom:1px solid var(--line);}
   .cert-row{display:flex;gap:16px;flex-wrap:wrap;margin-top:24px;}
@@ -152,6 +166,7 @@
       <p class="role-line">AI-native developer with a construction background — I solve real-world problems through technology.</p>
       <div class="ctas">
         <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="resume/Mosiah_James_Resume.pdf" target="_blank" rel="noopener" class="btn btn-outline">Resume (PDF)</a>
         <a href="#contact" class="btn btn-outline">Contact Me</a>
       </div>
       <div class="scale-note">SCALE 1:100</div>
@@ -228,30 +243,8 @@
   <div class="wrap">
     <h2 style="font-family:'Space Grotesk';font-size:28px;font-weight:600;margin-bottom:8px;">Projects and Case Studies</h2>
     <div class="proj-grid">
-      
-      <!-- INSIDE YOUR PORTFOLIO index.html -->
-<div class="card">
-  <div class="thumb" style="background:linear-gradient(135deg,#2C6FBB,#3FA7D6);">⇄</div>
-  <div class="body">
-    <h5>Unit Converter</h5>
-    <p>Responsive app converting kilometers to miles seamlessly using dynamic JavaScript.</p>
-    <div class="tags"><span>HTML</span><span>CSS</span><span>JavaScript</span></div>
-    <div style="margin-top:16px; display:flex; gap:8px;">
-      
-      <!-- PASTE YOUR VERCEL LINK IN THE HREF BELOW -->
-      <a href="https://YOUR-UNIT-CONVERTER.vercel.app" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:10px; padding:8px 12px; background:var(--blue); color:var(--navy); border:none;">
-        Live Demo
-      </a>
-      
-      <a href="https://github.com/mosiahjames-ui/Unit-Converter" target="_blank" rel="noopener noreferrer" class="btn btn-outline" style="font-size:10px; padding:8px 12px;">
-        Source Code
-      </a>
 
-    </div>
-  </div>
-</div>
-
-      <!-- PROJECT 2: UNIT CONVERTER -->
+      <!-- PROJECT: UNIT CONVERTER -->
       <div class="card">
         <div class="thumb" style="background:linear-gradient(135deg,#2C6FBB,#3FA7D6);">⇄</div>
         <div class="body">
@@ -300,6 +293,101 @@
       </div>
 
     </div>
+
+    <!-- HANDS-ON BUILDS: carpentry and construction work -->
+    <div class="trades" id="hands-on">
+      <div class="kicker">Before Code — Hands-On Builds</div>
+      <h3>Built with my hands first</h3>
+      <p class="lede">Projects from my Basic Carpentry Pre-Apprenticeship at the School of Cooperative Technical Education (Co-op Tech): framing, sheetrock, stairs, light fixtures and custom woodwork. The same habits carry into my code: measure carefully, follow safety rules and finish what I start.</p>
+
+      <div class="media-grid">
+        <figure class="media-card">
+          <img src="images/trades/coop-tech-carpentry.jpg" alt="Co-op Tech 'Want to learn carpentry?' poster featuring the carpentry shop" loading="lazy">
+          <figcaption class="cap"><span class="type">Photo</span><h6>Co-op Tech Carpentry Program</h6><p>Basic Carpentry Pre-Apprenticeship, Brooklyn (Sept 2018 – June 2019): wood and metal framing, sheetrock, and safe use of hand and power tools.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <img src="images/trades/painted-panel-and-letters.jpg" alt="Hand-painted splatter panel with cut and painted wooden letters" loading="lazy">
+          <figcaption class="cap"><span class="type">Photo</span><h6>Painted Panel &amp; Cut Letters</h6><p>Cut, sanded and painted wooden letters with a matching hand-painted panel.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/hand-cut-letters.mp4" poster="images/trades/hand-cut-letters-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Hand-Cut Wooden Letters</h6><p>Letters I traced, cut out and sanded by hand on the shop workbench.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/football-bench.mp4" poster="images/trades/football-bench-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Football Bench</h6><p>A bench I built and finished, with a hand-painted football cutout on the side.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/coop-shop-framing.mp4" poster="images/trades/coop-shop-framing-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Co-op Tech Carpentry Shop</h6><p>Inside the Co-op Tech shop, with the wood-framed structure we built from studs and plates.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/practice-house.mp4" poster="images/trades/practice-house-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Practice House</h6><p>A small house we framed and sided with wood boards, with a working door opening.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/practice-wall-build.mp4" poster="images/trades/practice-wall-build-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Sheetrock Practice Wall</h6><p>Hanging and cutting sheetrock panels on a framed practice wall.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/room-framing-sheetrock.mp4" poster="images/trades/room-framing-sheetrock-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Framing a Room</h6><p>A room build in progress: ceiling joists overhead, sheetrock walls and the cleanup after.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/framed-room-walkthrough.mp4" poster="images/trades/framed-room-walkthrough-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Room Walkthrough</h6><p>Walking through the framed room: window opening, sheetrock walls and exposed ceiling joists.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/framing-and-stairs.mp4" poster="images/trades/framing-and-stairs-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Framing &amp; Stairs</h6><p>Plywood, clamps and the framing for a set of stairs inside the structure.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/light-fixture.mp4" poster="images/trades/light-fixture-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Light Fixture Install</h6><p>A light fixture mounted under the wood ceiling of our build.</p></figcaption>
+        </figure>
+      </div>
+
+      <h3 style="margin-top:48px;">On the job site: General Laborer</h3>
+      <p class="lede">Me at work as a general laborer on a Brooklyn construction site. I cleared debris, moved, loaded and secured materials, and kept the work zone safe alongside heavy equipment, following OSHA standards every day.</p>
+      <div class="media-grid">
+        <figure class="media-card">
+          <video src="images/trades/site-concrete-columns.mp4" poster="images/trades/site-concrete-columns-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Staging Materials</h6><p>Working inside the structure, where I staged and moved materials between the concrete columns.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-open-floor.mp4" poster="images/trades/site-open-floor-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Clearing the Floor</h6><p>A floor I helped clear of debris, with safety netting around the edges.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-brick-pile.mp4" poster="images/trades/site-brick-pile-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Debris Removal</h6><p>Brick and rubble I gathered up for removal.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-walkthrough.mp4" poster="images/trades/site-walkthrough-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Boots on the Ground</h6><p>Walking the site during my shift.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-excavation-crew.mp4" poster="images/trades/site-excavation-crew-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Excavation Crew</h6><p>The crew I worked with on a foundation dig.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-excavator.mp4" poster="images/trades/site-excavator-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Working Around Heavy Equipment</h6><p>Staying safe and alert while an excavator digs out the site.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-equipment-yard.mp4" poster="images/trades/site-equipment-yard-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Loading Yard</h6><p>Trucks and materials in the yard where we loaded and unloaded.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-loader.mp4" poster="images/trades/site-loader-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Loader on Site</h6><p>A loader moving materials through the yard.</p></figcaption>
+        </figure>
+        <figure class="media-card">
+          <video src="images/trades/site-barriers.mp4" poster="images/trades/site-barriers-poster.jpg" controls playsinline muted preload="none"></video>
+          <figcaption class="cap"><span class="type">Video</span><h6>Site Safety</h6><p>Jersey barriers set up to keep the work zone safe.</p></figcaption>
+        </figure>
+      </div>
+    </div>
   </div>
 </section>
 
@@ -336,9 +424,9 @@
    rel="noopener">        <div class="ico">in</div>
         <div><h6>LinkedIn</h6><p>linkedin.com/in/mosiah-james</p></div>
       </a>
-      <a class="contact-item" href="#">
+      <a class="contact-item" href="resume/Mosiah_James_Resume.pdf" download target="_blank" rel="noopener">
         <div class="ico">&darr;</div>
-        <div><h6>Download Resume</h6><p>PDF</p></div>
+        <div><h6>Download Resume</h6><p>PDF · AI-Native Developer</p></div>
       </a>
     </div>
   </div>
